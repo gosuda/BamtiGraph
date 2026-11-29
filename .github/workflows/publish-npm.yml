@@ -18,7 +18,8 @@ jobs:
 
   publish:
     needs: verify
-    runs-on: depot-ubuntu-24.04
+    # npm trusted publishing requires a GitHub-hosted runner.
+    runs-on: ubuntu-24.04
     environment: npm
     permissions:
       contents: read
